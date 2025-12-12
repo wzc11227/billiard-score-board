@@ -1,0 +1,5 @@
+{
+  "name": "Copy of CueMaster AI",
+  "description": "An intelligent 8-ball pool scoreboard and match tracker. Features customizable teams, a robust rule-engine state machine, and an AI commentator powered by Gemini.",
+  "requestFramePermissions": []
+}
